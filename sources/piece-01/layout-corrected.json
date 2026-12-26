@@ -1,5 +1,5 @@
 {
-	"note": "Corrected layout boxes, in the page image's pixel space. The measure zones in score.mei are the measure boxes grown by a margin.",
+	"note": "Corrected layout boxes, in the page image's pixel space. The measure zones in score.mei are the measure boxes grown by a margin. systems gives per page how many of the measures each system has.",
 	"layoutModel": {
 		"name": "dvorak-ola",
 		"version": "2.0-2025-03-09"
@@ -70,8 +70,105 @@
 					"lry": 1956
 				}
 			],
-			"staves": [],
-			"grandstaves": []
+			"staves": [
+				{
+					"ulx": 311,
+					"uly": 172,
+					"lrx": 1807,
+					"lry": 232
+				},
+				{
+					"ulx": 315,
+					"uly": 323,
+					"lrx": 1805,
+					"lry": 384
+				},
+				{
+					"ulx": 323,
+					"uly": 474,
+					"lrx": 1810,
+					"lry": 534
+				},
+				{
+					"ulx": 325,
+					"uly": 625,
+					"lrx": 1812,
+					"lry": 686
+				},
+				{
+					"ulx": 196,
+					"uly": 807,
+					"lrx": 1792,
+					"lry": 868
+				},
+				{
+					"ulx": 128,
+					"uly": 958,
+					"lrx": 1805,
+					"lry": 1020
+				},
+				{
+					"ulx": 129,
+					"uly": 1109,
+					"lrx": 1805,
+					"lry": 1170
+				},
+				{
+					"ulx": 202,
+					"uly": 1259,
+					"lrx": 1791,
+					"lry": 1321
+				},
+				{
+					"ulx": 129,
+					"uly": 1442,
+					"lrx": 968,
+					"lry": 1503
+				},
+				{
+					"ulx": 126,
+					"uly": 1593,
+					"lrx": 966,
+					"lry": 1654
+				},
+				{
+					"ulx": 127,
+					"uly": 1744,
+					"lrx": 968,
+					"lry": 1804
+				},
+				{
+					"ulx": 127,
+					"uly": 1895,
+					"lrx": 971,
+					"lry": 1956
+				}
+			],
+			"grandstaves": [
+				{
+					"ulx": 326,
+					"uly": 474,
+					"lrx": 1813,
+					"lry": 687
+				},
+				{
+					"ulx": 126,
+					"uly": 1109,
+					"lrx": 1805,
+					"lry": 1322
+				},
+				{
+					"ulx": 127,
+					"uly": 1744,
+					"lrx": 970,
+					"lry": 1956
+				}
+			],
+			"systems": [
+				3,
+				4,
+				3
+			]
 		}
 	]
 }
